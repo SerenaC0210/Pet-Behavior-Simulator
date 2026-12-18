@@ -4,8 +4,8 @@ An interactive VR experience where you can step into the world of your pets. Mee
 This project provides a safe and interactive VR environment where users can actively learn and respond to pet behaviors without too much risk to themselves or animals. 
 
 ## Additional Media 
-Website: (https://sites.google.com/u.rochester.edu/pet-behavior-simulator/home)
-Video: (https://youtu.be/SWsP7qxnUNI)
+- Website: (https://sites.google.com/u.rochester.edu/pet-behavior-simulator/home)
+- Video: (https://youtu.be/SWsP7qxnUNI)
 
 ### Assets from Unity's asset store
 - House Asset: Free: House Interior by Studio Billion (https://assetstore.unity.com/packages/3d/props/interior/free-house-interior-223416#content)
